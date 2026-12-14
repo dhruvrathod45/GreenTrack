@@ -157,17 +157,6 @@ README.md
 STUDENT_GUIDE.md
 ```
 
-## Screenshots
-
-Place verified screenshots in `screenshots/`:
-
-- `screenshots/overview.png`
-- `screenshots/energy-analytics.png`
-- `screenshots/carbon-intelligence.png`
-- `screenshots/ml-forecasting.png`
-- `screenshots/anomaly-detection.png`
-- `screenshots/sustainability-reports.png`
-
 ## Developer
 
 **Dhruv Rathod**
